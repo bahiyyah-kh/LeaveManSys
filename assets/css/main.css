@@ -1,0 +1,32 @@
+
+.loginPage {
+    background-image: url('./img/Premier\ Agent\ Network.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+h3{
+    color: #0e8d80;
+}
+.login{
+    background-color: white;
+    width: 350px;
+    height: 350px;
+    position: relative;
+    background-position: center center;
+}
+.sumbitButton {
+    position: absolute;
+    right: 15px;
+    bottom: 15px;
+    padding:5px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #0e8d80;
+    color: white;
+}
+form input{
+    padding: 5px;
+    border: none;
+    border-bottom: 1px solid #b0acb1;
+}
